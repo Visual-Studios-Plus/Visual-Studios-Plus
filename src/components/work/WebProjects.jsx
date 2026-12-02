@@ -10,8 +10,8 @@ import { gsap, reduced, canHover } from '../../lib/motion.js';
 const PROJECTS = [
 	{
 		id: 'swarna', name: 'Swarna & Sons', kind: 'Heritage e-commerce website', place: 'Kandy & Colombo, Sri Lanka',
-		url: 'https://swarnaandsons.vercel.app/', logo: { bg: '#11100f', fit: 'wide' },
-		media: { desktop: '/assets/web/swarna-desk.png', mobile: '/assets/web/swarna-mob.png', logo: '/assets/web/logo-swarna.svg', desktopAspectRatio: '1357 / 643' },
+		url: 'https://swarnaandsons.vercel.app/', logo: { bg: '#11100f', fit: 'mark' },
+		media: { desktop: '/assets/web/swarna-desk.png', mobile: '/assets/web/swarna-mob.png', logo: '/assets/web/logo-swarna.svg' },
 		metric: [ '70+', 'Years of Sri Lankan craftsmanship' ],
 		text: 'A considered digital home for a Sri Lankan heritage house: **five collections** spanning sacred objects, ceremony, awards, tableware and home, with **Kandy and Colombo showrooms** and online consultations.',
 		stats: [ [ '70+', 'years of heritage craftsmanship' ], [ '5', 'product collections' ], [ '2', 'showrooms in Kandy & Colombo' ], [ 'Worldwide', 'shipping & consultation' ] ],
@@ -28,8 +28,8 @@ const PROJECTS = [
 	},
 	{
 		id: 'frontpage', name: 'FRONT PAGE', kind: 'Digital news platform', place: 'Malé, Maldives',
-		url: 'https://front-page-male.vercel.app/home', logo: { bg: '#101113', fit: 'wide' },
-		media: { desktop: '/assets/web/frontpage-desk.png', mobile: '/assets/web/frontpage-mob.png', logo: '/assets/web/logo-frontpage.png', desktopAspectRatio: '1357 / 643' },
+		url: 'https://front-page-male.vercel.app/home', logo: { bg: '#101113', fit: 'mark' },
+		media: { desktop: '/assets/web/frontpage-desk.png', mobile: '/assets/web/frontpage-mob.png', logo: '/assets/web/logo-frontpage.png' },
 		metric: [ 'Malé', 'Independent digital journalism' ],
 		text: 'An independent news platform from Malé, bringing **Maldives and world coverage** together with a **day-and-night reading theme**, live coverage, audio briefings and a daily newsletter.',
 		stats: [ [ 'Malé', 'editorial base' ], [ 'Live', 'newsroom coverage' ], [ 'Audio', 'briefings & dispatches' ], [ 'Day / night', 'reading themes' ] ],
@@ -37,7 +37,7 @@ const PROJECTS = [
 	},
 	{
 		id: 'sobako', name: 'Sobako', kind: 'E-commerce website', place: 'Sri Lanka',
-		url: 'https://sobako-one.vercel.app/', logo: { bg: '#fefbf4', fit: 'wide' },
+		url: 'https://sobako-one.vercel.app/', logo: { bg: '#fefbf4', fit: 'mark' },
 		media: { desktop: '/assets/web/sobako-desk.png', mobile: '/assets/web/sobako-mob.png', logo: '/assets/web/logo-sobako.png' },
 		metric: [ '11', 'Featured pantry products' ],
 		text: 'A warm online pantry for traditional Sri Lankan staples, with **heritage rice, herbal porridge and stone-milled flour**, an island-wide delivery journey and an **11-item featured range**.',
@@ -46,7 +46,7 @@ const PROJECTS = [
 	},
 	{
 		id: 'zoomx', name: 'ZOOM X', kind: 'E-commerce & product catalogue', place: 'Sri Lanka',
-		url: 'https://zoom-x-six.vercel.app/', logo: { bg: '#ffffff', fit: 'wide' },
+		url: 'https://zoom-x-six.vercel.app/', logo: { bg: '#ffffff', fit: 'mark' },
 		media: { desktop: '/assets/web/zoomx-desk-refresh.png', mobile: '/assets/web/zoomx-mob.png', logo: '/assets/web/logo-zoomx.png' },
 		metric: [ '10', 'Home-care products' ],
 		text: 'A product storefront for Sri Lanka’s home-care range: **ten cleaning and personal-care products**, six shopping categories and dedicated **bulk enquiries** for business customers.',
@@ -55,8 +55,8 @@ const PROJECTS = [
 	},
 	{
 		id: 'cargoworld', name: 'Cargo World Wide', kind: 'Freight & logistics website', place: 'Colombo to the United States',
-		url: 'https://cargoworld-nine.vercel.app/', logo: { bg: '#101113', fit: 'wide' },
-		media: { desktop: '/assets/web/cargoworld-desk.png', mobile: '/assets/web/cargoworld-mob.png', logo: '/assets/web/logo-cargoworld.webp', desktopAspectRatio: '1357 / 643' },
+		url: 'https://cargoworld-nine.vercel.app/', logo: { bg: '#101113', fit: 'mark' },
+		media: { desktop: '/assets/web/cargoworld-desk.png', mobile: '/assets/web/cargoworld-mob.png', logo: '/assets/web/logo-cargoworld.webp' },
 		metric: [ '4', 'US warehouse locations' ],
 		text: 'A door-to-door freight experience connecting Colombo with the United States: **four US warehouses**, weekly ocean sailings and a company-owned fleet for the final mile, with air, ocean and specialist freight services.',
 		stats: [ [ '2008', 'forwarding since' ], [ '4', 'US warehouse locations' ], [ 'Weekly', 'Colombo ocean sailings' ], [ '26–36 days', 'Colombo-to-US transit' ] ],
@@ -64,8 +64,8 @@ const PROJECTS = [
 	},
 	{
 		id: 'richlife', name: 'Rich Life', kind: 'Seasonal cheese-box storefront', place: 'Sri Lanka',
-		url: 'https://richlife-self.vercel.app/', logo: { bg: '#ffffff', fit: 'wide' },
-		media: { desktop: '/assets/web/richlife-desk.png', mobile: '/assets/web/richlife-mob.png', logo: '/assets/web/logo-richlife.svg', desktopAspectRatio: '1354 / 642' },
+		url: 'https://richlife-self.vercel.app/', logo: { bg: '#ffffff', fit: 'mark' },
+		media: { desktop: '/assets/web/richlife-desk.png', mobile: '/assets/web/richlife-mob.png', logo: '/assets/web/logo-richlife.svg' },
 		metric: [ '3', 'Items per cheese box' ],
 		text: 'A festive product experience built around a **customisable cheese box**, **twelve serving ideas** and one-tap **WhatsApp ordering** for gifts and holiday gatherings.',
 		stats: [ [ '3', 'items per box' ], [ '12', 'ways to enjoy cheese' ], [ '3 decades', 'of dairy-making' ], [ 'Rs 2,270', 'displayed box total' ] ],
@@ -106,8 +106,8 @@ const PROJECTS = [
 	},
 	{
 		id: 'chibs', name: 'Chibs & Co.', kind: 'E-commerce website', place: 'Handmade gifts',
-		url: 'https://chibsandco.vercel.app/', logo: { bg: '#2a1f6b', fit: 'fill' },
-		media: { desktop: '/assets/web/chibs-desk.png', mobile: '/assets/web/chibs-mob.png', desktopAspectRatio: '1357 / 643' },
+		url: 'https://chibsandco.vercel.app/', logo: { bg: '#2a1f6b', fit: 'mark' },
+		media: { desktop: '/assets/web/chibs-desk.png', mobile: '/assets/web/chibs-mob.png' },
 		metric: [ '6', 'Gift collections' ],
 		text: 'A warm storefront for hand-painted wooden dolls: **six collections** from weddings to pets, a **custom-order flow** and **WhatsApp enquiries** for every bespoke Chibi.',
 		stats: [ [ '6', 'collections' ], [ '100%', 'hand-painted' ], [ '1 : 1', 'custom orders' ], [ 'WhatsApp', 'instant enquiries' ] ],
@@ -123,7 +123,7 @@ const PROJECTS = [
 	},
 	{
 		id: 'carbon', name: 'Carbon Activated Corp Lanka', kind: 'Industrial product catalogue', place: 'Sri Lanka',
-		url: 'https://carbon-activated-lanka.vercel.app/', logo: { bg: '#ffffff', fit: 'wide' },
+		url: 'https://carbon-activated-lanka.vercel.app/', logo: { bg: '#ffffff', fit: 'mark' },
 		media: { desktop: '/assets/web/carbon-desk.png', mobile: '/assets/web/carbon-mob.png', logo: '/assets/web/logo-carbon.png' },
 		metric: [ '5', 'Featured carbon grades' ],
 		text: 'A clear procurement journey for Sri Lankan activated carbon: **five featured product grades**, applications across **water, food, air and precious-metal recovery**, and direct quote, grade and document requests.',
