@@ -6,64 +6,25 @@ import { gsap, reduced, canHover } from '../../lib/motion.js';
  * live sites at desktop and 402 x 874 CSS-pixel mobile viewports. Text in
  * **double stars** is picked out in highlight yellow; figures come from each live site.
  */
+// Keep projects in display order; add new projects at the top.
 const PROJECTS = [
 	{
-		id: 'bigman', name: 'Big Man & Co', kind: 'Restaurant website', place: 'Malé, Maldives',
-		url: 'https://bigman-demo.vercel.app/', logo: { bg: '#0b0b0b', fit: 'mark' },
-		metric: [ '16', 'Menu sections online' ],
-		text: 'An appetite-first site for a grilled-burger house on Chaandhanee Magu, with **online ordering**, **two full menus** for dine-in and Hulhumalé delivery, and a gallery of the restaurant’s own food photography.',
-		stats: [ [ '16', 'menu sections with prices' ], [ '6', 'burger styles to build' ], [ '2', 'menus: dine-in & delivery' ], [ '2017', 'serving Malé since' ] ],
-		tags: [ 'Online ordering', 'Menu & pricing', 'PDF menus', 'Food gallery' ]
+		id: 'swarna', name: 'Swarna & Sons', kind: 'Heritage e-commerce website', place: 'Kandy & Colombo, Sri Lanka',
+		url: 'https://swarnaandsons.vercel.app/', logo: { bg: '#11100f', fit: 'wide' },
+		media: { desktop: '/assets/web/swarna-desk.png', mobile: '/assets/web/swarna-mob.png', logo: '/assets/web/logo-swarna.svg', desktopAspectRatio: '1357 / 643' },
+		metric: [ '70+', 'Years of Sri Lankan craftsmanship' ],
+		text: 'A considered digital home for a Sri Lankan heritage house: **five collections** spanning sacred objects, ceremony, awards, tableware and home, with **Kandy and Colombo showrooms** and online consultations.',
+		stats: [ [ '70+', 'years of heritage craftsmanship' ], [ '5', 'product collections' ], [ '2', 'showrooms in Kandy & Colombo' ], [ 'Worldwide', 'shipping & consultation' ] ],
+		tags: [ 'Silver & brass', 'Sacred objects', 'Homeware', 'Online consultations' ]
 	},
 	{
-		id: 'highrise', name: 'Highrise International', kind: 'Events & MICE website', place: 'Malé & Colombo',
-		url: 'https://highrise-international.vercel.app/', logo: { bg: '#ffffff', fit: 'wide' },
-		metric: [ '250+', 'Major productions showcased' ],
-		text: 'A corporate home for one of South Asia’s event houses: **seven flagship properties** from the South Asian Travel Awards to the Maldives Living Expo, a **landmark-productions portfolio** and an inquiry flow for new events.',
-		stats: [ [ '18+', 'years of industry leadership' ], [ '250+', 'major productions' ], [ '45+', 'exhibition editions' ], [ '8', 'international capitals' ] ],
-		tags: [ 'Portfolio', 'Flagship profiles', 'Event inquiries', 'Leadership' ]
-	},
-	{
-		id: 'neomed', name: 'Neomed International', kind: 'Product catalogue website', place: 'Sri Lanka',
-		url: 'https://neomed-international.vercel.app/', logo: { bg: '#ffffff', fit: 'wide' },
-		metric: [ '25+', 'Years of excellence' ],
-		text: 'A trustworthy catalogue for a health, personal, home and pet care company: **five core categories**, quality credentials up front (**GMP, ISO & SLS**) and real customer testimonials.',
-		stats: [ [ '25+', 'years of excellence' ], [ '5', 'core product categories' ], [ 'GMP · ISO', 'certified products' ], [ 'Islandwide', 'distribution' ] ],
-		tags: [ 'Product ranges', 'Exports', 'Testimonials', 'Careers' ]
-	},
-	{
-		id: 'chibs', name: 'Chibs & Co.', kind: 'E-commerce website', place: 'Handmade gifts',
-		url: 'https://chibsandco.vercel.app/', logo: { bg: '#2a1f6b', fit: 'fill' },
-		media: { desktop: '/assets/web/chibs-desk.png', mobile: '/assets/web/chibs-mob.png', desktopAspectRatio: '1357 / 643' },
-		metric: [ '6', 'Gift collections' ],
-		text: 'A warm storefront for hand-painted wooden dolls: **six collections** from weddings to pets, a **custom-order flow** and **WhatsApp enquiries** for every bespoke Chibi.',
-		stats: [ [ '6', 'collections' ], [ '100%', 'hand-painted' ], [ '1 : 1', 'custom orders' ], [ 'WhatsApp', 'instant enquiries' ] ],
-		tags: [ 'Collections', 'Customisation', 'Gallery', 'How it works' ]
-	},
-	{
-		id: 'medium', name: 'MEDIUM Events', kind: 'Events & agency website', place: 'Malé, Maldives',
-		url: 'https://medium-event-web.vercel.app/', logo: { bg: '#13229f', fit: 'wide' },
-		metric: [ '200', 'Facebook responses · CIF 2025' ],
-		text: 'Built to sell sponsorship: **four industry forums** across construction, marine, aviation and Build Expo, event histories, **sponsors like Ooredoo and SITA**, and a direct **Become a sponsor** route.',
-		stats: [ [ '9', 'events hosted' ], [ '4', 'event series' ], [ '200', 'Facebook responses, CIF 2025' ], [ '60+', 'years combined experience' ] ],
-		tags: [ 'Event series', 'Sponsorship', 'News', 'Partners' ]
-	},
-	{
-		id: 'maldives', name: 'Visiting Maldives', kind: 'Travel guide website', place: 'Maldives',
-		url: 'https://visiting-maldives-rqaf.vercel.app/', logo: { bg: '#14121a', fit: 'wide' },
-		metric: [ '1,192', 'Coral islands across the guide' ],
-		text: 'An independent, island-by-island guide to the Maldives: **four themes** from marine life to heritage, most-read guides with **season and atoll on every card**, a **bilingual English / Dhivehi** interface and a plan-your-trip hub.',
-		stats: [ [ '1,192', 'coral islands' ], [ '26', 'natural atolls' ], [ '4', 'ways to explore' ], [ '99%', 'ocean' ] ],
-		tags: [ 'Travel guides', 'Atolls & islands', 'Trip planner', 'Saved guides' ]
-	},
-	{
-		id: 'carbon', name: 'Carbon Activated Corp Lanka', kind: 'Industrial product catalogue', place: 'Sri Lanka',
-		url: 'https://carbon-activated-lanka.vercel.app/', logo: { bg: '#ffffff', fit: 'wide' },
-		media: { desktop: '/assets/web/carbon-desk.png', mobile: '/assets/web/carbon-mob.png', logo: '/assets/web/logo-carbon.png' },
-		metric: [ '5', 'Featured carbon grades' ],
-		text: 'A clear procurement journey for Sri Lankan activated carbon: **five featured product grades**, applications across **water, food, air and precious-metal recovery**, and direct quote, grade and document requests.',
-		stats: [ [ '5', 'featured grades' ], [ '5', 'application areas' ], [ '8', 'standards listed' ], [ '3', 'buyer pathways' ] ],
-		tags: [ 'Product catalogue', 'Applications', 'Grade finder', 'Quote requests' ]
+		id: 'tizam', name: 'Tizam', kind: 'Fine jewellery website', place: 'Colombo, Sri Lanka',
+		url: 'https://tizam.vercel.app/', logo: { bg: '#342d28', fit: 'wide' },
+		media: { desktop: '/assets/web/tizam-desk.png', mobile: '/assets/web/tizam-mob.png', logo: '/assets/web/logo-tizam.png', desktopAspectRatio: '1357 / 643' },
+		metric: [ '43', 'Pieces in the lookbook' ],
+		text: 'A fine-jewellery showcase for Gem Paradise: **43 lookbook pieces**, Ceylon sapphires and natural diamonds, **18-karat gold** craftsmanship, and bespoke commissions from its Colombo atelier.',
+		stats: [ [ '43', 'lookbook pieces' ], [ '3', 'generations of craft' ], [ '18K', 'gold atelier craft' ], [ 'Colombo', 'atelier' ] ],
+		tags: [ 'Ceylon sapphires', 'Fine jewellery', 'Bespoke commissions', 'Lookbook' ]
 	},
 	{
 		id: 'frontpage', name: 'FRONT PAGE', kind: 'Digital news platform', place: 'Malé, Maldives',
@@ -93,6 +54,15 @@ const PROJECTS = [
 		tags: [ 'Product catalogue', 'Home care', 'Bulk enquiries', 'Online ordering' ]
 	},
 	{
+		id: 'cargoworld', name: 'Cargo World Wide', kind: 'Freight & logistics website', place: 'Colombo to the United States',
+		url: 'https://cargoworld-nine.vercel.app/', logo: { bg: '#101113', fit: 'wide' },
+		media: { desktop: '/assets/web/cargoworld-desk.png', mobile: '/assets/web/cargoworld-mob.png', logo: '/assets/web/logo-cargoworld.webp', desktopAspectRatio: '1357 / 643' },
+		metric: [ '4', 'US warehouse locations' ],
+		text: 'A door-to-door freight experience connecting Colombo with the United States: **four US warehouses**, weekly ocean sailings and a company-owned fleet for the final mile, with air, ocean and specialist freight services.',
+		stats: [ [ '2008', 'forwarding since' ], [ '4', 'US warehouse locations' ], [ 'Weekly', 'Colombo ocean sailings' ], [ '26–36 days', 'Colombo-to-US transit' ] ],
+		tags: [ 'Ocean & air freight', 'Warehousing', 'Customs brokerage', 'Door-to-door delivery' ]
+	},
+	{
 		id: 'richlife', name: 'Rich Life', kind: 'Seasonal cheese-box storefront', place: 'Sri Lanka',
 		url: 'https://richlife-self.vercel.app/', logo: { bg: '#ffffff', fit: 'wide' },
 		media: { desktop: '/assets/web/richlife-desk.png', mobile: '/assets/web/richlife-mob.png', logo: '/assets/web/logo-richlife.svg', desktopAspectRatio: '1354 / 642' },
@@ -102,22 +72,71 @@ const PROJECTS = [
 		tags: [ 'Gift boxes', 'Cheese selection', 'Recipe ideas', 'WhatsApp ordering' ]
 	},
 	{
-		id: 'swarna', name: 'Swarna & Sons', kind: 'Heritage e-commerce website', place: 'Kandy & Colombo, Sri Lanka',
-		url: 'https://swarnaandsons.vercel.app/', logo: { bg: '#11100f', fit: 'wide' },
-		media: { desktop: '/assets/web/swarna-desk.png', mobile: '/assets/web/swarna-mob.png', logo: '/assets/web/logo-swarna.svg', desktopAspectRatio: '1357 / 643' },
-		metric: [ '70+', 'Years of Sri Lankan craftsmanship' ],
-		text: 'A considered digital home for a Sri Lankan heritage house: **five collections** spanning sacred objects, ceremony, awards, tableware and home, with **Kandy and Colombo showrooms** and online consultations.',
-		stats: [ [ '70+', 'years of heritage craftsmanship' ], [ '5', 'product collections' ], [ '2', 'showrooms in Kandy & Colombo' ], [ 'Worldwide', 'shipping & consultation' ] ],
-		tags: [ 'Silver & brass', 'Sacred objects', 'Homeware', 'Online consultations' ]
+		id: 'utc', name: 'UTC Advertising & Events', kind: 'Advertising & events website', place: 'Doha, Qatar',
+		url: 'https://utc-qatar.vercel.app/', logo: { bg: '#ffffff', fit: 'wide' },
+		media: { desktop: '/assets/web/utc-desk.png', mobile: '/assets/web/utc-mob.png', logo: '/assets/web/logo-utc.png', desktopAspectRatio: '1357 / 643' },
+		metric: [ '8', 'Services under one roof' ],
+		text: 'An end-to-end presence for a Qatar-based advertising and events team: **eight services** across signage, print, space branding, events and fit-outs, a portfolio of real-world projects, and a **concept-to-installation** quote journey.',
+		stats: [ [ '8', 'services' ], [ '4', 'featured projects' ], [ '3', 'delivery stages' ], [ 'Qatar', 'service area' ] ],
+		tags: [ 'Signage & wayfinding', 'Space branding', 'Print & events', 'Fit-outs' ]
 	},
 	{
-		id: 'cargoworld', name: 'Cargo World Wide', kind: 'Freight & logistics website', place: 'Colombo to the United States',
-		url: 'https://cargoworld-nine.vercel.app/', logo: { bg: '#101113', fit: 'wide' },
-		media: { desktop: '/assets/web/cargoworld-desk.png', mobile: '/assets/web/cargoworld-mob.png', logo: '/assets/web/logo-cargoworld.webp', desktopAspectRatio: '1357 / 643' },
-		metric: [ '4', 'US warehouse locations' ],
-		text: 'A door-to-door freight experience connecting Colombo with the United States: **four US warehouses**, weekly ocean sailings and a company-owned fleet for the final mile, with air, ocean and specialist freight services.',
-		stats: [ [ '2008', 'forwarding since' ], [ '4', 'US warehouse locations' ], [ 'Weekly', 'Colombo ocean sailings' ], [ '26–36 days', 'Colombo-to-US transit' ] ],
-		tags: [ 'Ocean & air freight', 'Warehousing', 'Customs brokerage', 'Door-to-door delivery' ]
+		id: 'maldives', name: 'Visiting Maldives', kind: 'Travel guide website', place: 'Maldives',
+		url: 'https://visiting-maldives-rqaf.vercel.app/', logo: { bg: '#14121a', fit: 'wide' },
+		metric: [ '1,192', 'Coral islands across the guide' ],
+		text: 'An independent, island-by-island guide to the Maldives: **four themes** from marine life to heritage, most-read guides with **season and atoll on every card**, a **bilingual English / Dhivehi** interface and a plan-your-trip hub.',
+		stats: [ [ '1,192', 'coral islands' ], [ '26', 'natural atolls' ], [ '4', 'ways to explore' ], [ '99%', 'ocean' ] ],
+		tags: [ 'Travel guides', 'Atolls & islands', 'Trip planner', 'Saved guides' ]
+	},
+	{
+		id: 'highrise', name: 'Highrise International', kind: 'Events & MICE website', place: 'Malé & Colombo',
+		url: 'https://highrise-international.vercel.app/', logo: { bg: '#ffffff', fit: 'wide' },
+		metric: [ '250+', 'Major productions showcased' ],
+		text: 'A corporate home for one of South Asia’s event houses: **seven flagship properties** from the South Asian Travel Awards to the Maldives Living Expo, a **landmark-productions portfolio** and an inquiry flow for new events.',
+		stats: [ [ '18+', 'years of industry leadership' ], [ '250+', 'major productions' ], [ '45+', 'exhibition editions' ], [ '8', 'international capitals' ] ],
+		tags: [ 'Portfolio', 'Flagship profiles', 'Event inquiries', 'Leadership' ]
+	},
+	{
+		id: 'medium', name: 'MEDIUM Events', kind: 'Events & agency website', place: 'Malé, Maldives',
+		url: 'https://medium-event-web.vercel.app/', logo: { bg: '#13229f', fit: 'wide' },
+		metric: [ '200', 'Facebook responses · CIF 2025' ],
+		text: 'Built to sell sponsorship: **four industry forums** across construction, marine, aviation and Build Expo, event histories, **sponsors like Ooredoo and SITA**, and a direct **Become a sponsor** route.',
+		stats: [ [ '9', 'events hosted' ], [ '4', 'event series' ], [ '200', 'Facebook responses, CIF 2025' ], [ '60+', 'years combined experience' ] ],
+		tags: [ 'Event series', 'Sponsorship', 'News', 'Partners' ]
+	},
+	{
+		id: 'chibs', name: 'Chibs & Co.', kind: 'E-commerce website', place: 'Handmade gifts',
+		url: 'https://chibsandco.vercel.app/', logo: { bg: '#2a1f6b', fit: 'fill' },
+		media: { desktop: '/assets/web/chibs-desk.png', mobile: '/assets/web/chibs-mob.png', desktopAspectRatio: '1357 / 643' },
+		metric: [ '6', 'Gift collections' ],
+		text: 'A warm storefront for hand-painted wooden dolls: **six collections** from weddings to pets, a **custom-order flow** and **WhatsApp enquiries** for every bespoke Chibi.',
+		stats: [ [ '6', 'collections' ], [ '100%', 'hand-painted' ], [ '1 : 1', 'custom orders' ], [ 'WhatsApp', 'instant enquiries' ] ],
+		tags: [ 'Collections', 'Customisation', 'Gallery', 'How it works' ]
+	},
+	{
+		id: 'neomed', name: 'Neomed International', kind: 'Product catalogue website', place: 'Sri Lanka',
+		url: 'https://neomed-international.vercel.app/', logo: { bg: '#ffffff', fit: 'wide' },
+		metric: [ '25+', 'Years of excellence' ],
+		text: 'A trustworthy catalogue for a health, personal, home and pet care company: **five core categories**, quality credentials up front (**GMP, ISO & SLS**) and real customer testimonials.',
+		stats: [ [ '25+', 'years of excellence' ], [ '5', 'core product categories' ], [ 'GMP · ISO', 'certified products' ], [ 'Islandwide', 'distribution' ] ],
+		tags: [ 'Product ranges', 'Exports', 'Testimonials', 'Careers' ]
+	},
+	{
+		id: 'carbon', name: 'Carbon Activated Corp Lanka', kind: 'Industrial product catalogue', place: 'Sri Lanka',
+		url: 'https://carbon-activated-lanka.vercel.app/', logo: { bg: '#ffffff', fit: 'wide' },
+		media: { desktop: '/assets/web/carbon-desk.png', mobile: '/assets/web/carbon-mob.png', logo: '/assets/web/logo-carbon.png' },
+		metric: [ '5', 'Featured carbon grades' ],
+		text: 'A clear procurement journey for Sri Lankan activated carbon: **five featured product grades**, applications across **water, food, air and precious-metal recovery**, and direct quote, grade and document requests.',
+		stats: [ [ '5', 'featured grades' ], [ '5', 'application areas' ], [ '8', 'standards listed' ], [ '3', 'buyer pathways' ] ],
+		tags: [ 'Product catalogue', 'Applications', 'Grade finder', 'Quote requests' ]
+	},
+	{
+		id: 'bigman', name: 'Big Man & Co', kind: 'Restaurant website', place: 'Malé, Maldives',
+		url: 'https://bigman-demo.vercel.app/', logo: { bg: '#0b0b0b', fit: 'mark' },
+		metric: [ '16', 'Menu sections online' ],
+		text: 'An appetite-first site for a grilled-burger house on Chaandhanee Magu, with **online ordering**, **two full menus** for dine-in and Hulhumalé delivery, and a gallery of the restaurant’s own food photography.',
+		stats: [ [ '16', 'menu sections with prices' ], [ '6', 'burger styles to build' ], [ '2', 'menus: dine-in & delivery' ], [ '2017', 'serving Malé since' ] ],
+		tags: [ 'Online ordering', 'Menu & pricing', 'PDF menus', 'Food gallery' ]
 	}
 ];
 
@@ -186,7 +205,7 @@ export default function WebProjects( { eyebrow = '(03) Selected web projects' } 
 						<p className="eyebrow">{ eyebrow }</p>
 						<h2 className="sectionTitle" id="webProjTitle">Sites we have built.</h2>
 					</div>
-					<p className="lede">Thirteen live websites, designed and developed in-house. Every figure below comes from the client’s own site.</p>
+					<p className="lede">{ PROJECTS.length } live websites, designed and developed in-house. Every figure below comes from the client’s own site.</p>
 				</div>
 				<ol className="webProj_list">
 					{ PROJECTS.map( ( p, i ) => (
