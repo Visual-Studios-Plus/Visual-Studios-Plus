@@ -2,9 +2,9 @@ import { Fragment, useLayoutEffect, useRef } from 'react';
 import { gsap, reduced, canHover } from '../../lib/motion.js';
 
 /*
- * Sites the studio has designed and built. Screenshots are the live sites at
- * 2x (desktop) and at the iPhone 18's 402 x 874 pt viewport (phone), lightly sharpened. Text in **double stars**
- * is picked out in highlight yellow; figures come from each live site.
+ * Sites the studio has designed and built. Screenshots are captured from the
+ * live sites at desktop and 402 x 874 CSS-pixel mobile viewports. Text in
+ * **double stars** is picked out in highlight yellow; figures come from each live site.
  */
 const PROJECTS = [
 	{
@@ -34,6 +34,7 @@ const PROJECTS = [
 	{
 		id: 'chibs', name: 'Chibs & Co.', kind: 'E-commerce website', place: 'Handmade gifts',
 		url: 'https://chibsandco.vercel.app/', logo: { bg: '#2a1f6b', fit: 'fill' },
+		media: { desktop: '/assets/web/chibs-desk.png', mobile: '/assets/web/chibs-mob.png', desktopAspectRatio: '1357 / 643' },
 		metric: [ '6', 'Gift collections' ],
 		text: 'A warm storefront for hand-painted wooden dolls: **six collections** from weddings to pets, a **custom-order flow** and **WhatsApp enquiries** for every bespoke Chibi.',
 		stats: [ [ '6', 'collections' ], [ '100%', 'hand-painted' ], [ '1 : 1', 'custom orders' ], [ 'WhatsApp', 'instant enquiries' ] ],
@@ -54,6 +55,69 @@ const PROJECTS = [
 		text: 'An independent, island-by-island guide to the Maldives: **four themes** from marine life to heritage, most-read guides with **season and atoll on every card**, a **bilingual English / Dhivehi** interface and a plan-your-trip hub.',
 		stats: [ [ '1,192', 'coral islands' ], [ '26', 'natural atolls' ], [ '4', 'ways to explore' ], [ '99%', 'ocean' ] ],
 		tags: [ 'Travel guides', 'Atolls & islands', 'Trip planner', 'Saved guides' ]
+	},
+	{
+		id: 'carbon', name: 'Carbon Activated Corp Lanka', kind: 'Industrial product catalogue', place: 'Sri Lanka',
+		url: 'https://carbon-activated-lanka.vercel.app/', logo: { bg: '#ffffff', fit: 'wide' },
+		media: { desktop: '/assets/web/carbon-desk.png', mobile: '/assets/web/carbon-mob.png', logo: '/assets/web/logo-carbon.png' },
+		metric: [ '5', 'Featured carbon grades' ],
+		text: 'A clear procurement journey for Sri Lankan activated carbon: **five featured product grades**, applications across **water, food, air and precious-metal recovery**, and direct quote, grade and document requests.',
+		stats: [ [ '5', 'featured grades' ], [ '5', 'application areas' ], [ '8', 'standards listed' ], [ '3', 'buyer pathways' ] ],
+		tags: [ 'Product catalogue', 'Applications', 'Grade finder', 'Quote requests' ]
+	},
+	{
+		id: 'frontpage', name: 'FRONT PAGE', kind: 'Digital news platform', place: 'Malé, Maldives',
+		url: 'https://front-page-male.vercel.app/home', logo: { bg: '#101113', fit: 'wide' },
+		media: { desktop: '/assets/web/frontpage-desk.png', mobile: '/assets/web/frontpage-mob.png', logo: '/assets/web/logo-frontpage.png' },
+		metric: [ 'Malé', 'Independent digital journalism' ],
+		text: 'An independent news platform from Malé, bringing **Maldives and world coverage** together with a **day-and-night reading theme**, live coverage, audio briefings and a daily newsletter.',
+		stats: [ [ 'Malé', 'editorial base' ], [ 'Live', 'newsroom coverage' ], [ 'Audio', 'briefings & dispatches' ], [ 'Day / night', 'reading themes' ] ],
+		tags: [ 'Digital journalism', 'Maldives & world', 'Live coverage', 'Audio briefings' ]
+	},
+	{
+		id: 'sobako', name: 'Sobako', kind: 'E-commerce website', place: 'Sri Lanka',
+		url: 'https://sobako-one.vercel.app/', logo: { bg: '#fefbf4', fit: 'wide' },
+		media: { desktop: '/assets/web/sobako-desk.png', mobile: '/assets/web/sobako-mob.png', logo: '/assets/web/logo-sobako.png' },
+		metric: [ '11', 'Featured pantry products' ],
+		text: 'A warm online pantry for traditional Sri Lankan staples, with **heritage rice, herbal porridge and stone-milled flour**, an island-wide delivery journey and an **11-item featured range**.',
+		stats: [ [ '11', 'featured products' ], [ '4', 'pantry categories' ], [ '64', 'Kalu Heenati reviews' ], [ 'Islandwide', 'delivery' ] ],
+		tags: [ 'Online shop', 'Traditional rice', 'Herbal porridge', 'Islandwide delivery' ]
+	},
+	{
+		id: 'zoomx', name: 'ZOOM X', kind: 'E-commerce & product catalogue', place: 'Sri Lanka',
+		url: 'https://zoom-x-six.vercel.app/', logo: { bg: '#ffffff', fit: 'wide' },
+		media: { desktop: '/assets/web/zoomx-desk-refresh.png', mobile: '/assets/web/zoomx-mob.png', logo: '/assets/web/logo-zoomx.png' },
+		metric: [ '10', 'Home-care products' ],
+		text: 'A product storefront for Sri Lanka’s home-care range: **ten cleaning and personal-care products**, six shopping categories and dedicated **bulk enquiries** for business customers.',
+		stats: [ [ '10', 'products in the range' ], [ '6', 'shop categories' ], [ '3', 'bulk sizes · 5L, 10L & 20L' ], [ 'Soon', 'online ordering' ] ],
+		tags: [ 'Product catalogue', 'Home care', 'Bulk enquiries', 'Online ordering' ]
+	},
+	{
+		id: 'richlife', name: 'Rich Life', kind: 'Seasonal cheese-box storefront', place: 'Sri Lanka',
+		url: 'https://richlife-self.vercel.app/', logo: { bg: '#ffffff', fit: 'wide' },
+		media: { desktop: '/assets/web/richlife-desk.png', mobile: '/assets/web/richlife-mob.png', logo: '/assets/web/logo-richlife.svg', desktopAspectRatio: '1354 / 642' },
+		metric: [ '3', 'Items per cheese box' ],
+		text: 'A festive product experience built around a **customisable cheese box**, **twelve serving ideas** and one-tap **WhatsApp ordering** for gifts and holiday gatherings.',
+		stats: [ [ '3', 'items per box' ], [ '12', 'ways to enjoy cheese' ], [ '3 decades', 'of dairy-making' ], [ 'Rs 2,270', 'displayed box total' ] ],
+		tags: [ 'Gift boxes', 'Cheese selection', 'Recipe ideas', 'WhatsApp ordering' ]
+	},
+	{
+		id: 'swarna', name: 'Swarna & Sons', kind: 'Heritage e-commerce website', place: 'Kandy & Colombo, Sri Lanka',
+		url: 'https://swarnaandsons.vercel.app/', logo: { bg: '#11100f', fit: 'wide' },
+		media: { desktop: '/assets/web/swarna-desk.png', mobile: '/assets/web/swarna-mob.png', logo: '/assets/web/logo-swarna.svg', desktopAspectRatio: '1357 / 643' },
+		metric: [ '70+', 'Years of Sri Lankan craftsmanship' ],
+		text: 'A considered digital home for a Sri Lankan heritage house: **five collections** spanning sacred objects, ceremony, awards, tableware and home, with **Kandy and Colombo showrooms** and online consultations.',
+		stats: [ [ '70+', 'years of heritage craftsmanship' ], [ '5', 'product collections' ], [ '2', 'showrooms in Kandy & Colombo' ], [ 'Worldwide', 'shipping & consultation' ] ],
+		tags: [ 'Silver & brass', 'Sacred objects', 'Homeware', 'Online consultations' ]
+	},
+	{
+		id: 'cargoworld', name: 'Cargo World Wide', kind: 'Freight & logistics website', place: 'Colombo to the United States',
+		url: 'https://cargoworld-nine.vercel.app/', logo: { bg: '#101113', fit: 'wide' },
+		media: { desktop: '/assets/web/cargoworld-desk.png', mobile: '/assets/web/cargoworld-mob.png', logo: '/assets/web/logo-cargoworld.webp', desktopAspectRatio: '1357 / 643' },
+		metric: [ '4', 'US warehouse locations' ],
+		text: 'A door-to-door freight experience connecting Colombo with the United States: **four US warehouses**, weekly ocean sailings and a company-owned fleet for the final mile, with air, ocean and specialist freight services.',
+		stats: [ [ '2008', 'forwarding since' ], [ '4', 'US warehouse locations' ], [ 'Weekly', 'Colombo ocean sailings' ], [ '26–36 days', 'Colombo-to-US transit' ] ],
+		tags: [ 'Ocean & air freight', 'Warehousing', 'Customs brokerage', 'Door-to-door delivery' ]
 	}
 ];
 
@@ -122,23 +186,23 @@ export default function WebProjects( { eyebrow = '(03) Selected web projects' } 
 						<p className="eyebrow">{ eyebrow }</p>
 						<h2 className="sectionTitle" id="webProjTitle">Sites we have built.</h2>
 					</div>
-					<p className="lede">Six live websites, designed and developed in-house. Every figure below comes from the client’s own site.</p>
+					<p className="lede">Thirteen live websites, designed and developed in-house. Every figure below comes from the client’s own site.</p>
 				</div>
 				<ol className="webProj_list">
 					{ PROJECTS.map( ( p, i ) => (
 						<li className={ `webProj${ i % 2 ? ' webProj--flip' : '' }` } key={ p.id }>
 							<div className="webProj_media" onMouseMove={ tilt } onMouseLeave={ untilt }>
 								<a className="webProj_browser" href={ p.url } target="_blank" rel="noopener noreferrer" aria-label={ `Open the ${ p.name } website` }>
-									<span className="webProj_shot"><img src={ `/assets/web/${ p.id }-desk.webp` } alt={ `${ p.name } website, home page on desktop` } loading="lazy" decoding="async" width="2400" height="1500" /></span>
+									<span className="webProj_shot" style={ p.media?.desktopAspectRatio ? { aspectRatio: p.media.desktopAspectRatio } : undefined }><img src={ p.media?.desktop || `/assets/web/${ p.id }-desk.webp` } alt={ `${ p.name } website, home page on desktop` } loading="lazy" decoding="async" width="2400" height="1500" /></span>
 								</a>
 								<div className="webProj_phoneWrap" aria-hidden="true">
-									<span className="webProj_phone"><span className="webProj_phone_screen"><img src={ `/assets/web/${ p.id }-mob.webp` } alt="" loading="lazy" decoding="async" width="804" height="1748" /></span></span>
+									<span className="webProj_phone"><span className="webProj_phone_screen"><img src={ p.media?.mobile || `/assets/web/${ p.id }-mob.webp` } alt="" loading="lazy" decoding="async" width="804" height="1748" /></span></span>
 								</div>
 							</div>
 							<div className="webProj_body">
 								<div className="webProj_brand">
 									<span className={ `webProj_logo webProj_logo--${ p.logo.fit }` } style={ { background: p.logo.bg } }>
-										<img src={ `/assets/web/logo-${ p.id }.webp` } alt={ `${ p.name } logo` } loading="lazy" />
+										<img src={ p.media?.logo || `/assets/web/logo-${ p.id }.webp` } alt={ `${ p.name } logo` } loading="lazy" />
 									</span>
 									<p className="webProj_metric"><strong data-count>{ p.metric[ 0 ] }</strong><span>{ p.metric[ 1 ] }</span></p>
 								</div>
