@@ -68,7 +68,7 @@ const PROJECTS = [
 	{
 		id: 'frontpage', name: 'FRONT PAGE', kind: 'Digital news platform', place: 'Malé, Maldives',
 		url: 'https://front-page-male.vercel.app/home', logo: { bg: '#101113', fit: 'wide' },
-		media: { desktop: '/assets/web/frontpage-desk.png', mobile: '/assets/web/frontpage-mob.png', logo: '/assets/web/logo-frontpage.png' },
+		media: { desktop: '/assets/web/frontpage-desk.png', mobile: '/assets/web/frontpage-mob.png', logo: '/assets/web/logo-frontpage.png', desktopAspectRatio: '1357 / 643' },
 		metric: [ 'Malé', 'Independent digital journalism' ],
 		text: 'An independent news platform from Malé, bringing **Maldives and world coverage** together with a **day-and-night reading theme**, live coverage, audio briefings and a daily newsletter.',
 		stats: [ [ 'Malé', 'editorial base' ], [ 'Live', 'newsroom coverage' ], [ 'Audio', 'briefings & dispatches' ], [ 'Day / night', 'reading themes' ] ],
