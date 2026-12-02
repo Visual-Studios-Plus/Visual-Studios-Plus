@@ -19,8 +19,8 @@ const PROJECTS = [
 	},
 	{
 		id: 'tizam', name: 'Tizam', kind: 'Fine jewellery website', place: 'Colombo, Sri Lanka',
-		url: 'https://tizam.vercel.app/', logo: { bg: '#342d28', fit: 'wide' },
-		media: { desktop: '/assets/web/tizam-desk.png', mobile: '/assets/web/tizam-mob.png', logo: '/assets/web/logo-tizam.png', desktopAspectRatio: '1357 / 643' },
+		url: 'https://tizam.vercel.app/', logo: { bg: '#342d28', fit: 'mark' },
+		media: { desktop: '/assets/web/tizam-desk.png', mobile: '/assets/web/tizam-mob.png', logo: '/assets/web/logo-tizam.png' },
 		metric: [ '43', 'Pieces in the lookbook' ],
 		text: 'A fine-jewellery showcase for Gem Paradise: **43 lookbook pieces**, Ceylon sapphires and natural diamonds, **18-karat gold** craftsmanship, and bespoke commissions from its Colombo atelier.',
 		stats: [ [ '43', 'lookbook pieces' ], [ '3', 'generations of craft' ], [ '18K', 'gold atelier craft' ], [ 'Colombo', 'atelier' ] ],
@@ -73,8 +73,8 @@ const PROJECTS = [
 	},
 	{
 		id: 'utc', name: 'UTC Advertising & Events', kind: 'Advertising & events website', place: 'Doha, Qatar',
-		url: 'https://utc-qatar.vercel.app/', logo: { bg: '#ffffff', fit: 'wide' },
-		media: { desktop: '/assets/web/utc-desk.png', mobile: '/assets/web/utc-mob.png', logo: '/assets/web/logo-utc.png', desktopAspectRatio: '1357 / 643' },
+		url: 'https://utc-qatar.vercel.app/', logo: { bg: '#ffffff', fit: 'mark' },
+		media: { desktop: '/assets/web/utc-desk.png', mobile: '/assets/web/utc-mob.png', logo: '/assets/web/logo-utc.png' },
 		metric: [ '8', 'Services under one roof' ],
 		text: 'An end-to-end presence for a Qatar-based advertising and events team: **eight services** across signage, print, space branding, events and fit-outs, a portfolio of real-world projects, and a **concept-to-installation** quote journey.',
 		stats: [ [ '8', 'services' ], [ '4', 'featured projects' ], [ '3', 'delivery stages' ], [ 'Qatar', 'service area' ] ],
