@@ -82,7 +82,7 @@ const PROJECTS = [
 	},
 	{
 		id: 'maldives', name: 'Visiting Maldives', kind: 'Travel guide website', place: 'Maldives',
-		url: 'https://visiting-maldives-rqaf.vercel.app/', logo: { bg: '#14121a', fit: 'wide' },
+		url: 'https://visiting-maldives-rqaf.vercel.app/', logo: { bg: '#14121a', fit: 'mark' },
 		metric: [ '1,192', 'Coral islands across the guide' ],
 		text: 'An independent, island-by-island guide to the Maldives: **four themes** from marine life to heritage, most-read guides with **season and atoll on every card**, a **bilingual English / Dhivehi** interface and a plan-your-trip hub.',
 		stats: [ [ '1,192', 'coral islands' ], [ '26', 'natural atolls' ], [ '4', 'ways to explore' ], [ '99%', 'ocean' ] ],
@@ -90,7 +90,7 @@ const PROJECTS = [
 	},
 	{
 		id: 'highrise', name: 'Highrise International', kind: 'Events & MICE website', place: 'Malé & Colombo',
-		url: 'https://highrise-international.vercel.app/', logo: { bg: '#ffffff', fit: 'wide' },
+		url: 'https://highrise-international.vercel.app/', logo: { bg: '#ffffff', fit: 'mark' },
 		metric: [ '250+', 'Major productions showcased' ],
 		text: 'A corporate home for one of South Asia’s event houses: **seven flagship properties** from the South Asian Travel Awards to the Maldives Living Expo, a **landmark-productions portfolio** and an inquiry flow for new events.',
 		stats: [ [ '18+', 'years of industry leadership' ], [ '250+', 'major productions' ], [ '45+', 'exhibition editions' ], [ '8', 'international capitals' ] ],
@@ -98,7 +98,7 @@ const PROJECTS = [
 	},
 	{
 		id: 'medium', name: 'MEDIUM Events', kind: 'Events & agency website', place: 'Malé, Maldives',
-		url: 'https://medium-event-web.vercel.app/', logo: { bg: '#13229f', fit: 'wide' },
+		url: 'https://medium-event-web.vercel.app/', logo: { bg: '#13229f', fit: 'mark' },
 		metric: [ '200', 'Facebook responses · CIF 2025' ],
 		text: 'Built to sell sponsorship: **four industry forums** across construction, marine, aviation and Build Expo, event histories, **sponsors like Ooredoo and SITA**, and a direct **Become a sponsor** route.',
 		stats: [ [ '9', 'events hosted' ], [ '4', 'event series' ], [ '200', 'Facebook responses, CIF 2025' ], [ '60+', 'years combined experience' ] ],
@@ -115,7 +115,7 @@ const PROJECTS = [
 	},
 	{
 		id: 'neomed', name: 'Neomed International', kind: 'Product catalogue website', place: 'Sri Lanka',
-		url: 'https://neomed-international.vercel.app/', logo: { bg: '#ffffff', fit: 'wide' },
+		url: 'https://neomed-international.vercel.app/', logo: { bg: '#ffffff', fit: 'mark' },
 		metric: [ '25+', 'Years of excellence' ],
 		text: 'A trustworthy catalogue for a health, personal, home and pet care company: **five core categories**, quality credentials up front (**GMP, ISO & SLS**) and real customer testimonials.',
 		stats: [ [ '25+', 'years of excellence' ], [ '5', 'core product categories' ], [ 'GMP · ISO', 'certified products' ], [ 'Islandwide', 'distribution' ] ],
